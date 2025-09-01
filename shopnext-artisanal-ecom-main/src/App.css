@@ -1,0 +1,32 @@
+/* ShopNext Artisanal E-commerce Platform
+   Custom styles and overrides
+   Created by Md Sahmat Ali - Full Stack Developer
+   Portfolio: https://sahmatali.dev
+*/
+
+/* Reset and base styles are handled by Tailwind CSS */
+/* This file is kept for any custom CSS that might be needed in the future */
+
+/* Custom scrollbar styling for webkit browsers */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: hsl(var(--muted));
+}
+
+::-webkit-scrollbar-thumb {
+  background: hsl(var(--primary));
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(var(--primary-glow));
+}
+
+/* Selection styling */
+::selection {
+  background: hsl(var(--primary) / 0.2);
+  color: hsl(var(--foreground));
+}
